@@ -138,7 +138,7 @@
   {
     "Model": "A321neo",
     "Typecode": "A21N",
-    "Count": 18,
+    "Count": 19,
     "Tails": [
       "A6-AEN",
       "A6-AEO",
@@ -157,7 +157,8 @@
       "A6-LRI",
       "A6-LRJ",
       "A6-LRK",
-      "A6-LRL"
+      "A6-LRL",
+      "A6-LRM"
     ]
   },
   {
