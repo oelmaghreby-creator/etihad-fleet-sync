@@ -122,7 +122,7 @@
   {
     "Model": "A321",
     "Typecode": "A321",
-    "Count": 9,
+    "Count": 10,
     "Tails": [
       "A6-AEB",
       "A6-AEC",
@@ -132,7 +132,8 @@
       "A6-AEG",
       "A6-AEH",
       "A6-AEI",
-      "A6-AEJ"
+      "A6-AEJ",
+      "A6-TIA"
     ]
   },
   {
