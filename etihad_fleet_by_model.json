@@ -113,9 +113,10 @@
   {
     "Model": "A320neo",
     "Typecode": "A20N",
-    "Count": 1,
+    "Count": 2,
     "Tails": [
-      "A6-EJB"
+      "A6-EJB",
+      "A6-EJE"
     ]
   },
   {
