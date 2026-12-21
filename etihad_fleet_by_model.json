@@ -47,12 +47,11 @@
   {
     "Model": "787-9",
     "Typecode": "B789",
-    "Count": 37,
+    "Count": 36,
     "Tails": [
       "A6-BLA",
       "A6-BLB",
       "A6-BLC",
-      "A6-BLD",
       "A6-BLE",
       "A6-BLF",
       "A6-BLG",
@@ -113,9 +112,10 @@
   {
     "Model": "A320neo",
     "Typecode": "A20N",
-    "Count": 2,
+    "Count": 3,
     "Tails": [
       "A6-EJB",
+      "A6-EJC",
       "A6-EJE"
     ]
   },
