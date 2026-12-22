@@ -17,7 +17,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-17T19:32:38Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-AED",
@@ -47,7 +47,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-22T05:50:18Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-AEG",
@@ -107,7 +107,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-20T16:57:05Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-AEP",
@@ -157,7 +157,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-11T02:44:26Z",
-    "LastSeenUtc": "2026-12-21T14:29:02Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-BLB",
@@ -207,7 +207,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-21T14:29:02Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-BLG",
@@ -237,7 +237,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-11T02:44:26Z",
-    "LastSeenUtc": "2026-12-22T05:50:18Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-BLJ",
@@ -297,7 +297,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-21T04:25:53Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-BLP",
@@ -307,7 +307,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T16:57:13Z",
-    "LastSeenUtc": "2026-12-22T05:50:18Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-BLQ",
@@ -357,7 +357,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-11T10:15:53Z",
-    "LastSeenUtc": "2026-12-22T13:37:28Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-BLV",
@@ -417,7 +417,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-22T13:37:28Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-BMB",
@@ -457,7 +457,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T19:29:17Z",
-    "LastSeenUtc": "2026-12-19T11:36:38Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-BMF",
@@ -477,7 +477,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-11T02:44:26Z",
-    "LastSeenUtc": "2026-12-21T22:24:48Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-BMH",
@@ -517,7 +517,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-22T13:37:28Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-BNB",
@@ -587,7 +587,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-22T13:37:28Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-BNI",
@@ -597,7 +597,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-22T13:37:28Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-BNJ",
@@ -677,7 +677,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T14:29:14Z",
-    "LastSeenUtc": "2026-12-21T22:24:48Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-EIH",
@@ -697,7 +697,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-21T22:24:48Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-EIJ",
@@ -757,7 +757,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T13:10:24Z",
-    "LastSeenUtc": "2026-12-22T13:37:28Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-EIU",
@@ -777,7 +777,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T14:29:14Z",
-    "LastSeenUtc": "2026-12-22T13:37:28Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-EIW",
@@ -817,7 +817,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-20T21:11:23Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-EJB",
@@ -977,7 +977,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-21T14:29:02Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-LRA",
@@ -1027,7 +1027,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-11T05:42:14Z",
-    "LastSeenUtc": "2026-12-21T22:24:48Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-LRF",
@@ -1087,7 +1087,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T14:29:14Z",
-    "LastSeenUtc": "2026-12-22T05:50:18Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-LRL",
@@ -1097,7 +1097,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-21T14:29:02Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-LRM",
@@ -1107,7 +1107,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-12-19T11:36:38Z",
-    "LastSeenUtc": "2026-12-22T05:50:18Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-TIA",
@@ -1117,7 +1117,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-12-19T20:56:59Z",
-    "LastSeenUtc": "2026-12-22T05:50:18Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-XWA",
@@ -1167,7 +1167,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-21T04:25:53Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-XWG",
@@ -1177,7 +1177,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-22T13:37:28Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-XWH",
@@ -1207,7 +1207,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-20T03:57:18Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-XWL",
@@ -1217,7 +1217,7 @@
     "Operator": "Etihad Airways",
     "Active": true,
     "FirstSeenUtc": "2026-07-10T11:06:46Z",
-    "LastSeenUtc": "2026-12-21T22:24:48Z"
+    "LastSeenUtc": "2026-12-22T20:42:32Z"
   },
   {
     "Title": "A6-XWN",
